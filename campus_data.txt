@@ -1,0 +1,44 @@
+# Campus data. L,name,x,y = a place. P,from,to,distance = a two-way path (metres).
+L,Parking Entry,195,255
+L,Gate 1,320,350
+L,Gate 2,330,242
+L,Gate 3,792,127
+L,Gate 4,965,291
+L,Gate 5,648,447
+L,Gate 6&7,500,472
+L,Admin,275,300
+L,CBM,445,270
+L,Mosque,525,225
+L,CCSIS,605,255
+L,SSK,565,385
+L,Industrial,650,185
+L,Library,705,175
+L,SAC,765,170
+L,Creek,940,195
+P,Parking Entry,Gate 2,79.13
+P,Parking Entry,Gate 1,87.37
+P,Gate 1,Admin,26.13
+P,Gate 1,CBM,86.9
+P,Gate 1,CBM,67.75
+P,Gate 1,Gate 6&7,137.77
+P,Gate 2,CBM,25.48
+P,Gate 2,Admin,39
+P,Gate 2,Gate 3,320
+P,Gate 3,SAC,10
+P,Gate 3,Gate 4,180
+P,Gate 4,Creek,72
+P,Gate 4,Gate 5,212.13
+P,Gate 5,Gate 6&7,100
+P,Gate 5,SSK,48.22
+P,Gate 6&7,SSK,89.18
+P,Admin,CBM,90
+P,Admin,CBM,60
+P,CBM,Mosque,35.48
+P,CBM,CCSIS,53.76
+P,CBM,CCSIS,82.78
+P,Mosque,CCSIS,25.73
+P,CCSIS,SSK,66.8
+P,CCSIS,Industrial,50
+P,Industrial,Library,40
+P,Library,SAC,50
+P,SAC,Creek,150

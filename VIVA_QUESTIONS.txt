@@ -1,0 +1,74 @@
+VIVA AND EXAM QUESTIONS - try them first, answers are NOT given.
+Each owner answers their own set aloud, without looking at the code.
+
+GRAPH, PathList  (Shan)
+ Viva
+  1. Why did we store the graph as an adjacency list and not as a table of 0s and 1s? Use V=16, E=27.
+  2. Why is every path added twice? What would break if it were added once?
+  3. Why do deleted places stay in the array, only switched off?
+ Exam
+  1. Draw the adjacency list for a graph with places A,B,C and paths A-B (5), B-C (7).
+  2. State the time complexity of adding a path and of checking whether two places are joined. Why?
+
+BFS and DFS  (Shan)
+ Viva
+  1. Why does BFS use a queue and DFS a stack? What changes if you swap them?
+  2. Why does BFS give the fewest hops? When is that not the shortest distance? Give an example from our data.
+  3. What does the 'seen' array prevent? What happens without it?
+ Exam
+  1. Dry-run BFS from A on the graph A-B, A-C, B-D, C-D. Show the queue after every step.
+  2. State the complexity of BFS and explain where V and E come from.
+
+HASH TABLE  (Arham)
+ Viva
+  1. What does the hash function do with the name "CBM"? Why do we convert to lower case first?
+  2. What is a collision, and how does chaining handle it?
+  3. Why does the table rehash, and why do all nodes have to be placed again?
+ Exam
+  1. Insert 12, 22, 32 into a table of 10 buckets using key % 10 with chaining. Draw it.
+  2. Give the average and worst-case lookup time and explain the difference.
+
+SORTING AND SEARCHING  (Arham)
+ Viva
+  1. Why must the array be sorted before binary search?
+  2. Why is insertion sort fast on a nearly sorted list and slow on a reversed one?
+  3. Our speed test: what do the three comparison counts show? What would you write in the report?
+ Exam
+  1. Dry-run insertion sort on 5, 2, 4, 1. Show the array after each pass.
+  2. How many comparisons does binary search need for 1,000 items at most? Explain.
+
+QUEUE  (Daim)
+ Viva
+  1. What does 'circular' mean here, and why do we use % data.length?
+  2. What happens when the queue is full? When it is empty?
+  3. Why is dequeue O(1) and not O(n)?
+ Exam
+  1. A circular queue of size 4 holds 3 items. Show front and count after: enqueue, dequeue, dequeue, enqueue.
+  2. Compare a queue and a stack in one sentence each, with a campus example.
+
+STACK AND UNDO  (Dhanesh)
+ Viva
+  1. Why is a stack the right structure for undo?
+  2. What does an UndoRecord store when a place is deleted, and why does it need the neighbour lists?
+  3. What happens if the user undoes twice in a row? Three times?
+ Exam
+  1. Push 1, 2, 3 then pop twice. What is on the stack? What does the next pop return?
+  2. Name two other real uses of a stack.
+
+FILE HANDLING  (Dhanesh)
+ Viva
+  1. What happens with a line that has a missing piece? How does the program stay safe?
+  2. Why do we load the file into new objects first, and only swap them in at the end?
+  3. What would break if a place name contained a comma?
+ Exam
+  1. Split the line "P,Gate 1,Admin,26.13" into parts. Which part is the distance, and what type is it?
+  2. Why do we save when the program exits?
+
+TESTING  (Owais)
+ Viva
+  1. Which test cases did you run for BFS? Include a place that does not exist and a route to itself.
+  2. How do you know the undo really restored the paths of a deleted place?
+  3. Which of our claims in the report are tested, and which are not?
+ Exam
+  1. Write four test cases (input, expected output) for the hash table.
+  2. What is the difference between a test that passes and a test that proves correctness?
